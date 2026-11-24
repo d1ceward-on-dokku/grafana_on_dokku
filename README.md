@@ -2,9 +2,13 @@
 
 [![Grafana](https://img.shields.io/badge/Grafana-13.3.1-blue.svg)](https://github.com/grafana/grafana/releases/tag/v13.3.1)
 [![Dokku](https://img.shields.io/badge/Dokku-Repo-blue.svg)](https://github.com/dokku/dokku)
-[![Maintenance](https://img.shields.io/badge/Maintained%3F-yes-green.svg)](https://github.com/d1ceward-on-dokku/grafana_on_dokku/graphs/commit-activity)
+[![Maintenance](https://img.shields.io/badge/Maintained%3F-no-red.svg)](https://github.com/d1ceward-on-dokku/grafana_on_dokku/graphs/commit-activity)
 
 # Run Grafana on Dokku
+
+> [!WARNING]
+> This project is no longer maintained and the GitHub repository is archived. I no longer have the time
+> to keep it up to date and I don't use Dokku anymore. Feel free to fork it if you need it.
 
 ## Overview
 
